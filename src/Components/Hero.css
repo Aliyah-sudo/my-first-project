@@ -1,0 +1,36 @@
+.hero{
+    width: 100%;
+    min-height: 100vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+}
+
+.hero-overlay{
+    width: 100%;
+    padding: 100px 20px;
+    background: rgba(0, 0, 0, 0.6);
+    text-align: center;
+    color: white;
+}
+
+.hero h1{
+    font-size: 3rem;
+}
+
+.hero-btn{
+    margin-top: 30px;
+    padding: 12px 30px;
+    background: #2563eb;
+    border: none;
+    color: white;
+    cursor: pointer;
+    border-radius:  6px;
+}
+
+@media (max-width: 768px) {
+    .hero h1 {
+        font-size: 2rem;
+    }
+}
